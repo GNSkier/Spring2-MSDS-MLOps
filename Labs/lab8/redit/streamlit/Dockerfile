@@ -1,4 +1,4 @@
-FROM python:3.12.9
+FROM python:3.14.0rc3
 
 RUN pip install -U pip 
 
